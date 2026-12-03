@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div class="main-container">
+        <header class="header">
+            <div class="top">
+                <h1>TaskManageR</h1>
+                <p>Manage your daily tasks.</p>
+            </div>
+            <section class="quote" aria-label="daily quote">
+                <div class="quote-content">
+                    <p id="quote-text" class="quote-text">Loading daily inspiration...</p>
+                    <p id="quote-author" class="quote-author"></p>
+                </div>
+                <button id="new-quote-button" class="new-quote-button">
+                    New Quote</button>
+            </section>
+        </header>
+        <main>
+            <section class="addtask">
+                <form id="taskform" class="taskform" novalidate>
+                    <input type="text" id="taskinput" class="taskinput" placeholder="What needs to be done?"
+                        aria-label="Task Title" autocomplete="off" />
+                    <button type="submit" class="addtaskbutton">Add Task</button>
+
+                </form>
+                <p id="errormessage" class="errormessage" role="alert">
+
+                </p>
+            </section>
+            <section class="statsgrid" aria-label="Task Statistics">
+                <div class="statdiv">
+                    <span class="stat-label" >TOTAL</span>
+                    <span id="stattotal" class="statvalue">0
+                
+                    </span>
+                </div>
+                <div class="statdiv">
+                    <span class="stat-label">PENDING</span>
+                    <span id="statpending" class="statvalue statpending">0</span>
+
+                </div>
+                <div class="statdiv">
+                    <span class="stat-label" >COMPLEATED</span>
+                    <span id="statcompleated" class="statvalue statcompleated">0
+                    </span>
+                    </div>
+            </section>
+
+            <section class=" filter-bar" aria-label="Filter Tasks">
+                <button type="button" class="filter-btn active" data-filter="all">All</button>
+                <button type="button" class="filter-btn" data-filter="pending">Pending</button>
+                <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+            </section>
+
+            <section class="tasklistsection">
+                <ul id="tasklist" class="tasklist"></ul>
+                <p id="emptymessage" class="emptymessage">No tasks yet. Add one above to get started!</p>
+            </section>
+        </main>
+            
+
+    </div>
+<script type="module" src="js/main.js"></script>
+</body>
+
+</html>
